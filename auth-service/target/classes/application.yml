@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/auth_db
+    username: postgres
+    password: admin
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+# Simple in-memory security (we'll ignore WebSecurity for now)
+#spring:
+#  main:
+#    allow-bean-definition-overriding: true
+
+jwt:
+  secret: mysimplesecretkeymysimplesecretkey
+  expiration-ms: 3600000
